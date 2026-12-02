@@ -43,4 +43,4 @@ Las descripciones y detalles técnicos se revisaron contra los README y el códi
 
 La navegación incluye menú móvil, enlace para saltar al contenido y estados de foco visibles. El sitio respeta la preferencia de movimiento reducido. Las habilidades se agrupan por áreas, con enlaces a proyectos, sin porcentajes de dominio. Los proyectos y las imágenes locales no dependen de la API de GitHub.
 
-La experiencia, formación, idiomas y habilidades coinciden con el CV v4 (`public/CV_*.pdf`): prácticas en Nextt, curso de Udia, SMX, 60 ECTS reconocidos en la UOC e inglés A2. Si cambia el CV, actualiza también estas secciones.
+La experiencia, formación, idiomas y habilidades coinciden con el CV en español (`public/CV_FrancescXavier_Martinez_Batlle_ES.pdf`, actualizado el 2026-12-02): prácticas en Nextt, curso de Udia, SMX, Grado en Ingeniería Informática en la UOC (sin ECTS reconocidos indicados) e inglés B1. El CV en inglés (`public/CV_FrancescXavier_Martinez_Batlle_EN.pdf`) está pendiente de actualizar: sigue con el contenido anterior (inglés A2 y ECTS). Si cambia el CV, actualiza también estas secciones.
