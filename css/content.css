@@ -20,6 +20,10 @@
 /* A. Proyectos: contenido y arte opcional sin cambiar la paleta. */
 .project-art--3{background:#dbe8eb}
 .project-art--3 .project-symbol{color:#476d7d}
+.project-art--4{background:#ece6c6}
+.project-art--4 .project-symbol{color:#7a6a2c}
+.project-art--5{background:#efd9dc}
+.project-art--5 .project-symbol{color:#84505b}
 .project-highlights{padding-left:18px;margin:0 0 22px;font-size:12px;color:var(--muted);line-height:1.75}
 .project-highlights li+li{margin-top:7px}
 .project-note{display:inline-block;align-self:flex-start;margin-bottom:12px;background:#e6ebda;color:#45523a;padding:4px 9px;border-radius:5px;font-size:10px;font-weight:600}

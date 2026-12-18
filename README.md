@@ -35,7 +35,7 @@ Edita `FEATURED_PROJECTS` en el último script de `index.html`. Cada entrada adm
 }
 ```
 
-Los cuatro proyectos actuales son GymFlow, Atlas, AI Project Lab y FocusFlow. La demo de FocusFlow está en https://dayplan-murex.vercel.app (la web se publica con el nombre DayPlan). AI Project Lab aún no tiene repositorio público: con `"repo": null` la tarjeta muestra «Repositorio privado» en lugar del botón; cuando se publique, basta con poner su URL. Si se sustituye un proyecto, actualiza también los enlaces de Habilidades. Las capturas opcionales deben ser WebP de aproximadamente 1200 px y calidad 80; sin captura se mantiene el arte abstracto.
+Los seis proyectos actuales son GymFlow, Atlas, AI Project Lab, FocusFlow, Launchpad y TurnoControl. La demo de FocusFlow está en https://dayplan-murex.vercel.app (la web se publica con el nombre DayPlan). AI Project Lab aún no tiene repositorio público: con `"repo": null` la tarjeta muestra «Repositorio privado» en lugar del botón; cuando se publique, basta con poner su URL. Si se sustituye un proyecto, actualiza también los enlaces de Habilidades. Las capturas opcionales deben ser WebP de aproximadamente 1200 px y calidad 80; sin captura se mantiene el arte abstracto.
 
 Las descripciones y detalles técnicos se revisaron contra los README y el código de los repositorios. GymFlow declara Room como dependencia, pero el guardado local revisado usa SharedPreferences y Gson; por eso los detalles de su tarjeta describen esa implementación.
 
