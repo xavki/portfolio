@@ -436,7 +436,7 @@
     "id": "project-launchpad",
     "name": "Launchpad",
     "area": "DevOps · Web",
-    "description": "Una plataforma autoalojada para desplegar mis propias aplicaciones en un servidor con git push. Construye la imagen Docker desde GitHub, la publica con HTTPS y permite volver a una versión anterior. Está pensada para un solo administrador.",
+    "description": "Una plataforma autoalojada para desplegar mis propias aplicaciones en un servidor con git push. Construye la imagen Docker desde GitHub, la publica con HTTPS y permite volver a una versión anterior. Versión 1.0.0, terminada y en mantenimiento.",
     "stack": [
       "TypeScript",
       "Node.js",
@@ -448,9 +448,9 @@
       "Caddy"
     ],
     "highlights": [
-      "Cambio de versión sin caída: la nueva recibe tráfico tras superar su healthcheck.",
+      "Cambio de versión sin caída y recuperación si el proceso muere a mitad de un despliegue.",
       "Deploy automático con webhooks de GitHub firmados y logs del build en tiempo real.",
-      "Variables de entorno cifradas, monitorización de contenedores y alertas a Discord."
+      "993 pruebas automáticas en x64 y ARM64, con PostgreSQL, Redis, Docker y Caddy reales."
     ],
     "repo": "https://github.com/xavki/launchpad-selfhosted",
     "demo": null,
