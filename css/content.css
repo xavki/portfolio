@@ -75,3 +75,8 @@
 .skill-group:last-child{grid-column:1 / -1}
 .skill-group-links{display:flex;flex-wrap:wrap;gap:8px 22px}
 @media(min-width:761px){.skill-group:last-child ul{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:32px}.skill-group:last-child li:nth-last-child(2){border-bottom:0}}
+
+/* Formación y certificados: si queda una tarjeta suelta, ocupa todo el ancho */
+#formacion .card:last-child:nth-child(odd),#certificados .card:last-child:nth-child(odd){grid-column:1/-1}
+/* Tableta: el menú de ocho enlaces cabe en una línea */
+@media(min-width:761px) and (max-width:860px){nav{gap:9px}nav a{white-space:nowrap}}

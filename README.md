@@ -39,6 +39,10 @@ Los seis proyectos actuales son GymFlow, Atlas, AI Project Lab, FocusFlow, Launc
 
 Las descripciones y detalles técnicos se revisaron contra los README y el código de los repositorios. GymFlow declara Room como dependencia, pero el guardado local revisado usa SharedPreferences y Gson; por eso los detalles de su tarjeta describen esa implementación.
 
+## Certificados
+
+La sección `#certificados` de `index.html` reúne cursos, insignias y certificados ya conseguidos, separados de Formación, que queda para los estudios oficiales. Cada uno es una tarjeta con nombre exacto, entidad y fecha, el más reciente primero. No añadas nada en curso ni lo llames «certificación» si es una insignia.
+
 ## Accesibilidad y mantenimiento
 
 La navegación incluye menú móvil, enlace para saltar al contenido y estados de foco visibles. El sitio respeta la preferencia de movimiento reducido. Las habilidades se agrupan por áreas, con enlaces a proyectos, sin porcentajes de dominio. Los proyectos y las imágenes locales no dependen de la API de GitHub.
